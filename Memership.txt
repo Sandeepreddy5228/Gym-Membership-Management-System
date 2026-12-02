@@ -1,0 +1,5 @@
+Gym Membership Purchase Feature
+
+Users can view available membership plans.
+Users canselect a membership plan.
+Users can purchase a membership plan.
